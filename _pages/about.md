@@ -27,6 +27,17 @@ If you are also interested in similar topics or seeking any form of research col
 PS: The second word in my name, Dai(岱), represents the Mount Tai in China ("岱宗夫如何？齐鲁青未了。"――《望岳》). The last word, Chi(墀), implies the stairs in palace ("以丹漆地，故称丹墀。"――《汉典职仪》).
 
 # Publications 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/iclr27.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection](https://arxiv.org/abs/2612.29963)
+
+**Daichi Zhang**, Tianyu Cui, Yong Xiao, Hang Su, Ke Xu, Qi Li.
+
+The Fifteenth International Conference on Learning Representations, ICLR 2027.
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2025</div><img src='images/arxiv_freq.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
