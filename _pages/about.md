@@ -108,7 +108,7 @@ International Joint Conferences on Artificial Intelligence (*IJCAI*) 2021: 1288-
 - [Look Through Masks: Towards Masked Face Recognition with De-occlusion Distillation.](https://dl.acm.org/doi/abs/10.1145/3394171.3413960?casa_token=-RpotDqKpjEAAAAA:82CNFQArjJS3XHGfVN4plecder5xdOYECThEGX2Qdjf4CQn5XRJPAbn_YX2KcZ5HJTwD7Od3E6lOsR4) Chenyu Li, Shiming Ge, **Daichi Zhang**, Jia Li. ACM International Conference on Multimedia (ACM MM) 2020: 3016-3024.
 - [Research Progress in the Interpretability of Deep Learning Models.](https://jcs.iie.ac.cn/xxaqxb/ch/reader/view_abstract.aspx?file_no=20200302&flag=1) Yingying Hua, **Daichi Zhang**, Shiming Ge. Journal of Cyber Security 5.3 (2020): 1-12.
 
-Besides, I serve as a reviewer for top-tier journals (including TIFS, TIP, TMM, et al.) and conferences (including CVPR, ICCV, ECCV, NeurIPS, ICLR, ACM MM, et al.).
+Besides, I serve as a reviewer for top-tier journals (including TIFS, TIP, TMM, et al.) and conferences (including ICLR, NeurIPS, ICML, CVPR, ICCV, ECCV, ACM MM, AAAI, et al.).
 
 # Educations
 - *2020.9 - 2025.6*, Ph.D., [University of Chinese Academy of Sciences](https://english.ucas.ac.cn/), Beijing, China.
@@ -137,7 +137,6 @@ Besides, I serve as a reviewer for top-tier journals (including TIFS, TIP, TMM, 
 
 # Awards
 - *2021.6*, Merit Student, University of Chinese Academy of Sciences.
-- *2019.10*, National Encouragement Scholarship, Philobiblion Scholarship, Tsinghua University.
 - *2019.6*, Merit Student, Tsinghua University.
 
 <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=a&t=tt&d=yaieltGruULNtzhLa2mlMTTvtIxwmJACI8l_7uGr2QY'></script>
