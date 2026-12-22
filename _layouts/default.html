@@ -7,6 +7,12 @@ layout: compress
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+
+    <!-- Umami Analytics -->
+    <script defer
+            src="https://cloud.umami.is/script.js"
+            data-website-id="96059ce4-f858-4609-8aaa-51e51ebac78a">
+    </script>
   </head>
 
   <body>
@@ -22,6 +28,14 @@ layout: compress
         <div class="page__inner-wrap">
           <section class="page__content" itemprop="text">
             {{ content }}
+
+            <!-- Visitor Map -->
+            <div style="text-align: center; margin-top: 30px;">
+              <a href="COUNTER_STATS_URL">
+                <img src="COUNTER_IMAGE_URL"
+                     alt="Visitor Map">
+              </a>
+            </div>
           </section>
         </div>
       </article>
