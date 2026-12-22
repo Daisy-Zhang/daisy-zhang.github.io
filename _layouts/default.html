@@ -29,13 +29,17 @@ layout: compress
           <section class="page__content" itemprop="text">
             {{ content }}
 
-            <!-- Visitor Map -->
-            <div style="text-align: center; margin-top: 30px;">
-              <a href="COUNTER_STATS_URL">
-                <img src="COUNTER_IMAGE_URL"
-                     alt="Visitor Map">
-              </a>
+            {% if page.url == "/" %}
+            <div style="max-width: 750px; margin: 30px auto;">
+              <iframe
+                src="https://cloud.umami.is/share/5Xc9XthhpY2wumW5"
+                width="100%"
+                height="450"
+                style="border: none; border-radius: 8px;"
+                loading="lazy">
+              </iframe>
             </div>
+          {% endif %}
           </section>
         </div>
       </article>
