@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Daichi Zhang (张岱墀)"
-description              : "CS Ph.D., AIGC/Multimodal Media Forensics, LLM/VLM/Agent/Embodied AI Safety, and Trustworthy AI."
+description              : "AIGC/Multimodal Media Forensics, LLM/VLM/Agent/Embodied AI Safety, and Trustworthy AI."
 repository               : "Daisy-Zhang/Daisy-Zhang.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -24,7 +24,7 @@ author:
   name             : "Daichi Zhang"
   name_cn          : "张岱墀"
   avatar           : "images/photo1.jpg"
-  bio              : "THU/UCAS/EPFL"
+  bio              : "CS Ph.D., THU/UCAS/EPFL"
   location         : "Beijing, China"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=uu4nw4wAAAAJ"
